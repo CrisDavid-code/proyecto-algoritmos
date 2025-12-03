@@ -1,0 +1,18 @@
+# Ignorar caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
+
