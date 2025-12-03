@@ -88,11 +88,11 @@ Ejecutar el archivo `main.py`. Se mostrará el siguiente menú interactivo:
 
 | Algoritmo            | Imagen PNG generada                              |
 |----------------------|--------------------------------------------------|
-| Prim                 | [Prim](docs/evidencias/prim_mst.png)             |
-| Kruskal              | [Kruskal](docs/evidencias/kruskal_mst.png)       |
-| Dijkstra             | [Dijkstra](docs/evidencias/dijkstra_paths.png)   |
-| Huffman – Árbol      | [Huffman Tree](docs/evidencias/huffman_tree.png) |
-| Huffman – Frecuencias| [Huffman Freq](docs/evidencias/huffman_freq.png) |
+| Prim                 | ![Prim](docs/evidencias/prim_mst.png)             |
+| Kruskal              | ![Kruskal](docs/evidencias/kruskal_mst.png)       |
+| Dijkstra             | ![Dijkstra](docs/evidencias/dijkstra_paths.png)   |
+| Huffman – Árbol      | ![Huffman Tree](docs/evidencias/huffman_tree.png) |
+| Huffman – Frecuencias| ![Huffman Freq](docs/evidencias/huffman_freq.png) |
 
 ---
 
@@ -104,7 +104,7 @@ Ejecutar el archivo `main.py`. Se mostrará el siguiente menú interactivo:
 - `feature/kruskal`
 - `feature/dijkstra`
 - `feature/huffman`
-- `hotfix/cambiar_nombre_readme` ✅
+- `hotfix/cambiar_nombre_readme`
 - `release/v1.0.0`
 - **Tag aplicado:** `v1.0.0`
 
